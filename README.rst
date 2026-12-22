@@ -410,3 +410,5 @@ See the CHANGELOG for more thanks!
 * Jonathan Hartley for the initial idea and implementation.
 
 .. Essai Quitus : ligne ajoutée pour déclencher un run.
+
+.. Essai Quitus : second commit (declenchement run).
