@@ -409,3 +409,4 @@ See the CHANGELOG for more thanks!
 * Andy Neff for fixing RESET of LIGHT_EX colors.
 * Jonathan Hartley for the initial idea and implementation.
 
+.. Essai Quitus (ready) : ligne ajoutée.
